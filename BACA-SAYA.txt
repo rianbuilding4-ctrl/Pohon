@@ -1,0 +1,6 @@
+Cara membuat file .jar:
+A) Komputer: pasang JDK 21 dan Gradle 9.2.1, lalu jalankan: gradle build
+B) HP: unggah isi folder ini ke repositori GitHub (termasuk folder .github),
+   buka tab Actions, tunggu selesai, unduh "pohon-nyata-jar".
+Jar ada di build/libs (pakai yang TANPA "-sources").
+Pasang di folder mods bersama Fabric API.
